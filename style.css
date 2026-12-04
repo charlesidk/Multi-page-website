@@ -15,12 +15,36 @@ ul li a {
 }
 
 ul li a:hover {
-  background-color: #111111;
+  background-color: #555555;
 }
 
-h1 {
+p {
+  margin: 4px;
+  text-align: left;
+}
+h2 {
   text-align: center;
 }
-p {
+
+body {
+  background-color: rgb(168, 168, 168);
   text-align: center;
+}
+img {
+  display: inline-block; 
+  width: 33%;
+  margin: 3px 1px;
+  aspect-ratio: 1/1; 
+  border-radius: 16px;
+  object-fit: cover;
+  vertical-align: top;
+}
+.about img {
+  width: 32%;
+}
+.center p {
+  text-align: center; 
+}
+h3 {
+  text-align: left; 
 }
